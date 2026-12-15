@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">VirtualKage</string>
+    <string name="desktop_start">Iniciar</string>
+    <string name="desktop_search">Pesquisar</string>
+</resources>
