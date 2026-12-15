@@ -1,0 +1,1 @@
+A automação de compilação do VirtualKage está configurada em .github/workflows/build.yml. O projeto é extraído do ZIP e compilado no GitHub Actions.
